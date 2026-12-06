@@ -1,4 +1,30 @@
-# ProsperoTV roadmap
+# Physalis — Release Pace & Roadmap
+
+[← Back to README](README.md) · [Open issues](https://github.com/Oliv3rmoon/Physalis/issues) · [Changelog](docs/CHANGELOG.md)
+
+<p align="center">
+  <img src="docs/images/quicksilver-release-pace.jpg" width="100%" alt="The Nightshade Family — Official PS5 Release Pace and Release Roadmap">
+</p>
+
+## Official Release Pace (Project Quicksilver & Steady-State Cadence)
+
+Physalis (`PPSA99003`) launches as **Wave 2: Media & Streaming** of the 4-wave **Project Quicksilver** rollout, then runs on the **Monthly Media** lane (**Week 4** of the 4-week rotating drop calendar):
+
+| Wave / Cycle | Apps Shipping | Status / Focus |
+| :--- | :--- | :--- |
+| **Wave 1: Foundation** | **Solanum 1.0: Herbarium** + **NightMount 2.0** | **LIVE Public + Insiders** ([GitHub 1.0.0](https://github.com/Oliv3rmoon/Solanum/releases/tag/1.0.0)) |
+| **Wave 2: Media & Stream** | **Datura 2.0**, **Physalis 2.0: Lantern** *(this repo)*, **Petunia 1.0** | **LIVE on Nightly Insiders** → Public in Solanum **~Dec 8** |
+| **Wave 3: VNs & Classics** | **Dulcamara 3.0: Nocturne**, **Mandrake 2.0: Sovereign** | **LIVE on Nightly Insiders** → Public in Solanum **~Dec 8** |
+| **Wave 4: Flagship Finale** | **Nightshade 2.0.0 × Belladonna 2.0** | **LIVE on Nightly Insiders** → Public in Solanum **~Dec 10** |
+| **Ongoing — Week 4 (Monthly)** | **Dulcamara** *(minor)* + **Physalis** + **Petunia** | Monthly IPTV, Plex, playback resilience & UI drop |
+
+- **24–48h Emergency Hotfixes:** Out-of-band anytime for crashes, Rest Mode failures, broken mounts, or firmware/`kstuff` shifts.
+- **Nightly Insider Early Access (3–5 days early):** Verified `nightly` Discord Insiders receive builds at **[nightly-insider.nightly-ps5.workers.dev](https://nightly-insider.nightly-ps5.workers.dev)** alongside complete GPL-3.0 Corresponding Source.
+- **Public Distribution:** Physalis `v2.0.0`+ ships publicly **1-click inside Solanum** via `https://nightly-store.nightly-ps5.workers.dev` (SHA-256 pinned in `Solanum-Catalog`, public GPL-3.0 source at `/v1/source/physalis/<tag>/`).
+
+---
+
+## Feature Ideas (Inherited from ProsperoTV)
 
 Ideas for future versions: some asked for by the community, some our own.
 None of them is scheduled or promised, and the order inside a group means
@@ -6,7 +32,7 @@ nothing. What the app already does is listed under
 [Features](docs/GUIDE.md#features).
 
 To ask for something that is not here, or to say which of these matters to
-you, [open an issue](https://github.com/ThatGuyKalvin/ProsperoTV/issues).
+you, [open an issue on Physalis](https://github.com/Oliv3rmoon/Physalis/issues) (or upstream [ProsperoTV](https://github.com/ThatGuyKalvin/ProsperoTV/issues)).
 
 ## From recent reports
 
