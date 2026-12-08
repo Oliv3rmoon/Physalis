@@ -290,9 +290,6 @@ No PlxNative code is included.
   five minutes is the default, and it can be turned off. The first button wakes
   the screen without activating a control. Active multiview stays visible.
 
-Provider requirements and validation for these features are in
-[the implementation guide](ROADMAP_IMPLEMENTATION.md).
-
 ## Video support
 
 | Codec | Supported path | Output classes |

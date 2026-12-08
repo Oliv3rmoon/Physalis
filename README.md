@@ -206,10 +206,6 @@ Copyright © 2026 BlackBearReloaded and contributors. Licensed under GPL-3.0-or-
 - **Legal use only.** Use it only with hardware, accounts and content you own.
   This project does not support or enable piracy.
 
-## AI assistance
-
-This project was developed with AI assistance from OpenAI and/or Anthropic tools.
-
 ## Help it grow
 
 Like Physalis? **[Star it](https://github.com/Oliv3rmoon/Physalis)** and **[join nightly on Discord](https://discord.gg/pSqgRU3YP9)**.
